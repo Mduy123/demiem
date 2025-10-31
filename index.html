@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hệ thống đếm điểm</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    text-align: center;
+    padding: 20px;
+  }
+  .player {
+    display: inline-block;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+  }
+  input {
+    margin: 5px;
+    padding: 6px;
+    width: 90%;
+  }
+  .score {
+    font-size: 24px;
+    font-weight: bold;
+    background: #e5e7eb;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 5px;
+  }
+  button {
+    margin-top: 5px;
+    padding: 6px 15px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #2563eb;
+  }
+  #finalInput {
+    margin-top: 20px;
+    font-size: 18px;
+    width: 200px;
+  }
+  #resultBox {
+    display: none;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+  }
+</style>
+</head>
+<body>
+
+<h1>🎯 Hệ thống đếm điểm</h1>
+
+<div id="playersContainer"></div>
+
+<div>
+  <h3>Nhập điểm cuối (mục tiêu):</h3>
+  <input type="number" id="finalInput" placeholder="VD: 100">
+</div>
+
+<div id="resultBox">
+  <h2>Kết quả</h2>
+  <p id="winnerText"></p>
+  <button onclick="resetGame()">OK</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
